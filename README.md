@@ -3,7 +3,7 @@ A simple, zero-dependency Python tool that opens and manages folders and files a
 
 ### The shape of the tree
 
-`CYD_OS/
+```CYD_OS/
 ├── platformio.ini                Build and upload config
 ├── include/
 │   └── config.h                  Display and pin settings
@@ -11,7 +11,8 @@ A simple, zero-dependency Python tool that opens and manages folders and files a
     ├── main.cpp                  Main entry point
     └── modules/
         └── wifi/
-            └── scanner.h         Wi-Fi scanner module`
+            └── scanner.h         Wi-Fi scanner module
+```
 
 ## Installation:
 ```bash
