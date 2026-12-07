@@ -17,7 +17,8 @@ Then open http://127.0.0.1:8765 in your browser
 
 ### The shape of the tree
 
-```CYD_OS/
+```
+CYD_OS/
 ├── platformio.ini                Build and upload config
 ├── include/
 │   └── config.h                  Display and pin settings
