@@ -1,4 +1,25 @@
-No external dependencies are required—only **Python 3**. Clone the repository and run the script with your target folder path:
+A simple, zero-dependency Python tool that opens and manages folders and files as an interactive tree with notes and an on-demand text editor.
+
+
+### The shape of the tree
+
+`CYD_OS/`
+
+`├── platformio.ini                Build and upload config`
+
+`├── include/`
+
+`│   └── config.h                  Display and pin settings`
+
+`└── src/`
+
+`    ├── main.cpp                  Main entry point`
+
+`    └── modules/`
+
+`        └── wifi/`
+
+`            └── scanner.h         Wi-Fi scanner module`
 
 ## Installation:
 ```bash
