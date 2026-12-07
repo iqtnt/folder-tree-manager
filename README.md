@@ -10,7 +10,7 @@ cd folder-tree-manager
 ```
 ## Use:
 ```bash
-python3 folder_tree_manager.py "/path/to/folder"
+python3 folder-tree-manager.py "/path/to/folder"
 ```
 Then open http://127.0.0.1:8765 in your browser
 
